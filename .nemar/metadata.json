@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HED schema library for SCORE annotations example",
-  "description": "A BIDS example dataset demonstrating annotation of intracranial EEG (iEEG) recordings with the HED schema library for SCORE (Standardized Computer-based Organized Reporting of EEG). It contains iEEG data from one subject recorded during clinical photic stimulation at Mayo Clinic. Events are annotated through an events.tsv column whose levels are defined as HED tags in the events.json sidecar, yielding machine-readable annotations validated with the BIDS and HED validators.",
-  "methods_description": "Intracranial EEG was recorded from one subject during clinical photic stimulation at Mayo Clinic Rochester, MN. Events were annotated with HED-SCORE tags via an annotation column in _events.tsv, with tag definitions in the _events.json sidecar.",
+  "description": "A BIDS example dataset demonstrating annotation of events with the HED SCORE (Standardized Computer-based Organized Reporting of EEG) schema library. It contains intracranial EEG from one subject recorded during clinical photic stimulation at Mayo Clinic. Event annotations are stored as HED tags in the events.tsv and events.json sidecar, and are machine readable and validated with the BIDS and HED validators.",
+  "methods_description": "Intracranial EEG (SEEG) was recorded from one subject during clinical photic stimulation at Mayo Clinic, Rochester, MN. Events are annotated with HED-SCORE tags in an annotation column of the _events.tsv, with levels defined in the _events.json sidecar.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -13,7 +13,13 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
+    },
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "stereo-EEG"
     },
     {
       "term": "Hierarchical Event Descriptors"
@@ -25,15 +31,13 @@
       "term": "SCORE"
     },
     {
+      "term": "event annotation"
+    },
+    {
       "term": "photic stimulation"
     },
     {
       "term": "BIDS"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -71,13 +75,13 @@
     "32.03 MB (583 files)"
   ],
   "formats": [
+    ".gz",
     ".json",
     ".md",
     ".tdat",
     ".tidx",
     ".tmet",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "58da0029e676f7dc6db0655b4770c52062c4674e81b9ed1eea59c7e9f3d29247"
+  "source_hash": "42444ad4bd69404e7081fb261aad16d5a0261f53f510691c63e549ecf4e48d7d"
 }
